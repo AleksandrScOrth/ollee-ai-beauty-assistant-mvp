@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Mac
+.DS_Store
+
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Local data
+leads.csv
+
+# IDE
+.vscode/
+.idea/
